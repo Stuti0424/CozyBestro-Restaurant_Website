@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header-container {
+    background-color: #333;
+    position: relative;
+    height: 120px;
+}
+
+.logo {
+    height: 100%;
+    width: auto;
+    float: left;
+    border-radius: 6px;
+    transform: scale(1.10);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.nav-links {
+    position: absolute;
+    top: 50%;
+    right: 30px;
+    transform: translateY(-50%);
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: large;
+}
+
+.logout-btn {
+    background-color: #dc3545 !important;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #c82333 !important;
+}
+
+.hero-section {
+    position: relative;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.hero-background {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('restaurant pic 3.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: black;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero-content h2 {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: black;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-top: 4px solid #ffd700;
+}
+
+.footer-contact a {
+    color: #FFD700;
+}
+
+.footer-copy {
+    font-size: small;
+    color: #ccc;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="feedbackform.css" />
+</head>
+<body>
+<header class="header">
+    <img src="the cozy bestro.jpg" alt="Restaurant Logo" class="logo"/>
+    <h1 class="title">Feedback-form </h1>
+     <div class="menu-links">
+            <a href="Home1.html">Home</a>
+        </div>
+</header>
+
+
+    <form class="feedback-form">
+        <label for="username">Customer Name:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your name here" required><br><br>
+
+        <label for="email">Customer Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email here" required><br><br>
+
+        <table class="feedback-table" border="1">
+            <tr>
+                <th>Feedback Category</th>
+                <th>Very Satisfied</th>
+                <th>Satisfied</th>
+                <th>Neutral</th>
+                <th>Dissatisfied</th>
+            </tr>
+
+            <tr>
+                <td>Quality of services provided</td>
+                <td><input type="radio" name="service_rating" value="Very Satisfied" required></td>
+                <td><input type="radio" name="service_rating" value="Satisfied"></td>
+                <td><input type="radio" name="service_rating" value="Neutral"></td>
+                <td><input type="radio" name="service_rating" value="Dissatisfied"></td>
+            </tr>
+            <tr>
+                <td>The friendliness of the employee</td>
+                <td><input type="radio" name="employee_behaviour" value="Very Satisfied" required></td>
+                <td><input type="radio" name="employee_behaviour" value="Satisfied"></td>
+                <td><input type="radio" name="employee_behaviour" value="Neutral"></td>
+                <td><input type="radio" name="employee_behaviour" value="Dissatisfied"></td>
+            </tr>
+            <tr>
+                <td>The quality of the food</td>
+                <td><input type="radio" name="food_quality" value="Very Satisfied" required></td>
+                <td><input type="radio" name="food_quality" value="Satisfied"></td>
+                <td><input type="radio" name="food_quality" value="Neutral"></td>
+                <td><input type="radio" name="food_quality" value="Dissatisfied"></td>
+            </tr>
+            <tr>
+                <td>The speed of service</td>
+                <td><input type="radio" name="service_speed" value="Very Satisfied" required></td>
+                <td><input type="radio" name="service_speed" value="Satisfied"></td>
+                <td><input type="radio" name="service_speed" value="Neutral"></td>
+                <td><input type="radio" name="service_speed" value="Dissatisfied"></td>
+            </tr>
+            <tr>
+                <td>Standards of cleanliness and hygiene</td>
+                <td><input type="radio" name="cleanliness" value="Very Satisfied" required></td>
+                <td><input type="radio" name="cleanliness" value="Satisfied"></td>
+                <td><input type="radio" name="cleanliness" value="Neutral"></td>
+                <td><input type="radio" name="cleanliness" value="Dissatisfied"></td>
+            </tr>
+            <tr>
+                <td>The decor of restaurant</td>
+                <td><input type="radio" name="decor" value="Very Satisfied" required></td>
+                <td><input type="radio" name="decor" value="Satisfied"></td>
+                <td><input type="radio" name="decor" value="Neutral"></td>
+                <td><input type="radio" name="decor" value="Dissatisfied"></td>
+            </tr>
+        </table>
+
+        <br><br>
+        <input type="submit" value="Submit your Feedback" class="submit-btn">
+    </form>
+
+    <footer class="footer">
+        <p>201- 1st Floor, Trident Plaza, Satellite Road, Ahmedabad</p>
+        <p>Email: <a href="mailto:thecosybistro24@gmail.com">thecosybistro24@gmail.com</a></p>
+        <p>Call: <a href="tel:9595959595">9595959595</a></p>
+        <div class="footer-note">&copy; 2025 The Cozy Bistro | All rights reserved</div>
+    </footer>
+                     
+</body>
+</html>

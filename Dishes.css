@@ -1,0 +1,143 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      background-color: #1c1b1f;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2e2c35;
+      padding: 20px 50px;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #f5d7a1;
+    }
+
+    .navbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.3s ease-in-out;
+    }
+
+    .nav-links a:hover {
+      color: #f5d7a1;
+    }
+
+    .btn {
+      background-color: #f5d7a1;
+      color: #1c1b1f;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: all 0.4s ease-in-out;
+    }
+
+    .btn:hover {
+      background-color: #ffffff;
+      color: #1c1b1f;
+      transform: scale(1.05);
+    }
+
+    .hero {
+      height: 50vh;
+      background: linear-gradient(rgba(28,27,31,0.9), rgba(28,27,31,0.9)),
+                  url('background.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 46px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    .gallery-section {
+      background-color: #333;
+      padding: 60px 50px;
+    }
+
+    .gallery-section h2 {
+      text-align: center;
+      font-size: 36px;
+      color: #d4a857;
+      margin-bottom: 40px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 15px;
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease-in-out;
+      display: block;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+   
+
+   
+      .navbar-nav {
+        flex-direction: column;
+      }
+
+     footer {
+            background-color: #333;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-top: 5px solid #FFD700;
+            margin-top: auto;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+    
